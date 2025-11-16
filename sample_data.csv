@@ -1,0 +1,101 @@
+city,total_due,first_name,last_name,notes
+Porto,57.35,John,Smith,Pending invoice
+Madrid,64.70,Ana,Sousa,Promo: SUMMER
+Coimbra,72.05,Diego,Luna,New account #3
+Aveiro,79.40,Luisa,Alves,Referral
+Braga,86.75,Carlos,Silva,VIP
+Faro,94.10,Maria,Costa,Expiring card #6
+Setubal,101.45,Pedro,Ferreira,Awaiting docs
+Lagos,108.80,Ines,Nogueira,International
+Viseu,116.15,Rita,Pereira,On hold #9
+Lisbon,123.50,Jane,Doe,Repeat customer
+Porto,130.85,John,Smith,Pending invoice
+Madrid,138.20,Ana,Sousa,Promo: SUMMER #12
+Coimbra,145.55,Diego,Luna,New account
+Aveiro,152.90,Luisa,Alves,Referral
+Braga,160.25,Carlos,Silva,VIP #15
+Faro,167.60,Maria,Costa,Expiring card
+Setubal,174.95,Pedro,Ferreira,Awaiting docs
+Lagos,182.30,Ines,Nogueira,International #18
+Viseu,189.65,Rita,Pereira,On hold
+Lisbon,197.00,Jane,Doe,Repeat customer
+Porto,204.35,John,Smith,Pending invoice #21
+Madrid,211.70,Ana,Sousa,Promo: SUMMER
+Coimbra,219.05,Diego,Luna,New account
+Aveiro,226.40,Luisa,Alves,Referral #24
+Braga,233.75,Carlos,Silva,VIP
+Faro,241.10,Maria,Costa,Expiring card
+Setubal,248.45,Pedro,Ferreira,Awaiting docs #27
+Lagos,255.80,Ines,Nogueira,International
+Viseu,263.15,Rita,Pereira,On hold
+Lisbon,270.50,Jane,Doe,Repeat customer #30
+Porto,277.85,John,Smith,Pending invoice
+Madrid,285.20,Ana,Sousa,Promo: SUMMER
+Coimbra,292.55,Diego,Luna,New account #33
+Aveiro,299.90,Luisa,Alves,Referral
+Braga,307.25,Carlos,Silva,VIP
+Faro,314.60,Maria,Costa,Expiring card #36
+Setubal,321.95,Pedro,Ferreira,Awaiting docs
+Lagos,329.30,Ines,Nogueira,International
+Viseu,336.65,Rita,Pereira,On hold #39
+Lisbon,344.00,Jane,Doe,Repeat customer
+Porto,351.35,John,Smith,Pending invoice
+Madrid,358.70,Ana,Sousa,Promo: SUMMER #42
+Coimbra,366.05,Diego,Luna,New account
+Aveiro,373.40,Luisa,Alves,Referral
+Braga,380.75,Carlos,Silva,VIP #45
+Faro,388.10,Maria,Costa,Expiring card
+Setubal,395.45,Pedro,Ferreira,Awaiting docs
+Lagos,402.80,Ines,Nogueira,International #48
+Viseu,410.15,Rita,Pereira,On hold
+Lisbon,417.50,Jane,Doe,Repeat customer
+Porto,424.85,John,Smith,Pending invoice #51
+Madrid,432.20,Ana,Sousa,Promo: SUMMER
+Coimbra,439.55,Diego,Luna,New account
+Aveiro,446.90,Luisa,Alves,Referral #54
+Braga,454.25,Carlos,Silva,VIP
+Faro,461.60,Maria,Costa,Expiring card
+Setubal,468.95,Pedro,Ferreira,Awaiting docs #57
+Lagos,476.30,Ines,Nogueira,International
+Viseu,483.65,Rita,Pereira,On hold
+Lisbon,491.00,Jane,Doe,Repeat customer #60
+Porto,498.35,John,Smith,Pending invoice
+Madrid,505.70,Ana,Sousa,Promo: SUMMER
+Coimbra,513.05,Diego,Luna,New account #63
+Aveiro,520.40,Luisa,Alves,Referral
+Braga,527.75,Carlos,Silva,VIP
+Faro,535.10,Maria,Costa,Expiring card #66
+Setubal,542.45,Pedro,Ferreira,Awaiting docs
+Lagos,549.80,Ines,Nogueira,International
+Viseu,557.15,Rita,Pereira,On hold #69
+Lisbon,564.50,Jane,Doe,Repeat customer
+Porto,571.85,John,Smith,Pending invoice
+Madrid,579.20,Ana,Sousa,Promo: SUMMER #72
+Coimbra,586.55,Diego,Luna,New account
+Aveiro,593.90,Luisa,Alves,Referral
+Braga,601.25,Carlos,Silva,VIP #75
+Faro,608.60,Maria,Costa,Expiring card
+Setubal,615.95,Pedro,Ferreira,Awaiting docs
+Lagos,623.30,Ines,Nogueira,International #78
+Viseu,630.65,Rita,Pereira,On hold
+Lisbon,638.00,Jane,Doe,Repeat customer
+Porto,645.35,John,Smith,Pending invoice #81
+Madrid,652.70,Ana,Sousa,Promo: SUMMER
+Coimbra,660.05,Diego,Luna,New account
+Aveiro,667.40,Luisa,Alves,Referral #84
+Braga,674.75,Carlos,Silva,VIP
+Faro,682.10,Maria,Costa,Expiring card
+Setubal,689.45,Pedro,Ferreira,Awaiting docs #87
+Lagos,696.80,Ines,Nogueira,International
+Viseu,704.15,Rita,Pereira,On hold
+Lisbon,711.50,Jane,Doe,Repeat customer #90
+Porto,718.85,John,Smith,Pending invoice
+Madrid,726.20,Ana,Sousa,Promo: SUMMER
+Coimbra,733.55,Diego,Luna,New account #93
+Aveiro,740.90,Luisa,Alves,Referral
+Braga,748.25,Carlos,Silva,VIP
+Faro,755.60,Maria,Costa,Expiring card #96
+Setubal,762.95,Pedro,Ferreira,Awaiting docs
+Lagos,770.30,Ines,Nogueira,International
+Viseu,777.65,Rita,Pereira,On hold #99
+Lisbon,785.00,Jane,Doe,Repeat customer
